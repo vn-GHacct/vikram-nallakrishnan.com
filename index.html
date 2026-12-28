@@ -4,26 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vikram Nallakrishnan</title>
-<meta name="description" content="Vikram Nallakrishnan. New site in progress.">
+<meta name="description" content="Vikram Nallakrishnan: work, projects, kitchen, travel and contact.">
+<link rel="canonical" href="https://vikram-nallakrishnan.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vikram Nallakrishnan">
+<meta property="og:description" content="Vikram Nallakrishnan: work, projects, kitchen, travel and contact.">
+<meta property="og:url" content="https://vikram-nallakrishnan.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-html,body{height:100%;margin:0}
-body{background:#0B1426;color:#F4F6F9;font-family:'Public Sans',system-ui,sans-serif;display:flex;align-items:center;justify-content:center;padding:32px;box-sizing:border-box}
-main{width:100%;max-width:1120px}
-h1{margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(48px,9vw,128px);line-height:1;letter-spacing:-0.03em}
-p{margin:24px 0 0;font-size:clamp(20px,2.4vw,28px);color:#8FB0FF}
-h1,p{animation:rise 400ms ease-out backwards}
-p{animation-delay:120ms}
+body{margin:0;background:#0B1426}
+a:focus-visible{outline:3px solid #8FB0FF;outline-offset:4px}
+.bucket{color:#F4F6F9;text-decoration:none;transition:color 250ms ease,opacity 250ms ease}
+.bucket>span:first-child{display:block;transition:transform 250ms ease}
+.bucket .arr{transition:transform 250ms ease,opacity 250ms ease}
+.bucket:hover,.bucket:focus-visible{color:#8FB0FF}
+.bucket:hover>span:first-child,.bucket:focus-visible>span:first-child{transform:translateX(8px)}
+.bucket:hover .arr,.bucket:focus-visible .arr{transform:translateX(12px);opacity:1}
+nav:hover .bucket:not(:hover),nav:focus-within .bucket:not(:focus-visible){opacity:0.4}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){h1,p{animation:none}}
+h1,.bucket{animation:rise 400ms ease-out backwards}
+.bucket:nth-child(1){animation-delay:120ms}
+.bucket:nth-child(2){animation-delay:180ms}
+.bucket:nth-child(3){animation-delay:240ms}
+.bucket:nth-child(4){animation-delay:300ms}
+.bucket:nth-child(5){animation-delay:360ms}
+@media (prefers-reduced-motion:reduce){h1,.bucket{animation:none}.bucket,.bucket>span:first-child,.bucket .arr{transition:none}.bucket:hover>span:first-child,.bucket:hover .arr{transform:none}}
 </style>
 </head>
 <body>
-<main>
-<h1>Vikram Nallakrishnan</h1>
-<p>In progress.</p>
+<div style="min-height:100vh;min-height:100svh;box-sizing:border-box;background:#0B1426;color:#F4F6F9;font-family:'Public Sans',system-ui,sans-serif;font-size:18px;line-height:1.5;display:flex;flex-direction:column">
+<main style="flex:1;width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:72px 32px;display:flex;flex-direction:column;justify-content:center">
+<h1 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(28px,3.2vw,44px);line-height:1.1;letter-spacing:-0.01em">Vikram Nallakrishnan</h1>
+<nav aria-label="Main" style="margin-top:56px;display:flex;flex-direction:column;gap:0">
+<a class="bucket" href="work/" style="min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(56px,9vw,128px);line-height:1.02;letter-spacing:-0.03em"><span>work</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="bucket" href="projects/" style="min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(56px,9vw,128px);line-height:1.02;letter-spacing:-0.03em"><span>projects</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="bucket" href="kitchen/" style="min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(56px,9vw,128px);line-height:1.02;letter-spacing:-0.03em"><span>kitchen</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="bucket" href="travel/" style="min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(56px,9vw,128px);line-height:1.02;letter-spacing:-0.03em"><span>travel</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<a class="bucket" href="contact/" style="min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(56px,9vw,128px);line-height:1.02;letter-spacing:-0.03em"><span>contact</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+</nav>
 </main>
+</div>
 </body>
 </html>
