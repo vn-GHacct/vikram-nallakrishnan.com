@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trip matcher</title>
+<meta name="description" content="Describe the trip you want and get places that fit, with a prompt to plan it in your own AI assistant.">
+<link rel="canonical" href="https://vikram-nallakrishnan.com/projects/trip-matcher/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trip matcher">
+<meta property="og:description" content="Describe the trip you want and get places that fit, with a prompt to plan it in your own AI assistant.">
+<meta property="og:url" content="https://vikram-nallakrishnan.com/projects/trip-matcher/">
+<meta property="og:image" content="https://vikram-nallakrishnan.com/projects/trip-matcher.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{--ink:#22313a;--soft:#5b6b74;--blue:#17608c;--line:#d9e1e4;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 Figtree,system-ui,sans-serif}
+button,textarea,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid #7fb6d6;outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+header{padding:24px 0 26px}.site{display:inline-flex;align-items:center;min-height:44px;margin-bottom:18px;color:var(--blue);font-weight:600;text-decoration:none}.site.back{float:right;font-weight:400}.site:hover{text-decoration:underline;text-underline-offset:3px}h1{font-size:42px;line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+form{display:flex;gap:10px;max-width:760px}#mood{flex:1;min-width:0;height:58px;padding:0 20px;border:1.5px solid #a9b8bf;border-radius:14px;background:#fff;font-size:18px}
+.go{border:0;border-radius:14px;background:var(--blue);color:#fff;font-weight:600;padding:0 26px;min-height:48px}.go:hover{background:#0f4d72}
+.try{margin:14px 0 0;color:var(--soft)}.try button,.plain{background:none;border:0;padding:6px 0;color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-align:left}.try button{margin-right:16px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:0 36px;align-items:start;padding-bottom:40px}
+h2{font-size:24px;font-weight:700;letter-spacing:-.01em;margin:0 0 18px;grid-column:1/-1}
+#list{display:grid;grid-template-columns:1fr 1fr;gap:36px 24px;list-style:none;margin:0;padding:0}
+.ph{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;background:#e6edf0}.none{display:grid;place-items:center;color:var(--soft)}
+h3{font-size:22px;line-height:1.25;font-weight:700;margin:14px 0 4px}h3 span{font-weight:400;color:var(--soft)}
+li p{margin:0 0 6px;text-wrap:pretty}li .facts{color:var(--soft);font-size:16px;margin-bottom:14px}
+.plan{background:#fff;border:1.5px solid var(--blue);color:var(--blue);font-weight:600;border-radius:12px;padding:0 18px;min-height:44px}.plan:hover{background:#edf5f9}
+aside{position:sticky;top:24px}#map{display:block;width:100%;aspect-ratio:4/5;border-radius:14px;background:#dfecf1}
+#map path{fill:#f6f4ec;stroke:#d5d9cf;stroke-width:1px;vector-effect:non-scaling-stroke}
+#map g{cursor:pointer}#map text{font-weight:600;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}#map circle{fill:var(--blue);stroke:#fff;stroke-width:2.5px}#map .on circle{fill:#d2492a}
+.pick{margin:18px 0 0}.pick summary{width:max-content;color:var(--blue);text-decoration:underline;text-underline-offset:3px;min-height:36px}
+.menus{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:8px 0 4px}#flynote{margin:4px 0;color:var(--soft)}#flynote:empty{display:none}
+select,.t{width:100%;height:46px;border:1.5px solid #a9b8bf;border-radius:10px;padding:0 12px;background:#fff;text-overflow:ellipsis}
+#wishes{display:flex;flex-wrap:wrap;gap:4px 22px;max-width:980px}.check{display:flex;gap:9px;align-items:center;min-height:40px;font-weight:400;margin:0}.check input{width:20px;height:20px;accent-color:var(--blue);margin:0;flex:none}
+#top{grid-column:1/-1;margin-bottom:18px;scroll-margin-top:12px}#head{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap;margin-bottom:6px}#head h2{margin:0}#say:focus{outline:0}#sorting{font-weight:400;margin:0;display:flex;align-items:center;gap:10px;white-space:nowrap;color:var(--soft)}#sorting select{width:auto;color:var(--ink)}
+.line{margin:0;color:var(--soft)}.line button:not(.plan){background:none;border:0;padding:8px 0;margin:0 14px 0 4px;color:var(--ink);font-weight:600}.line button b{color:var(--blue);font-size:19px;line-height:1;padding-left:3px}.line button:hover b{color:#0f4d72}.line .clear:not(.plan){color:var(--blue);font-weight:400;text-decoration:underline;text-underline-offset:3px}
+#saved{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}#tip,#unread{margin:4px 0 0;color:var(--soft)}
+.acts{display:flex;gap:20px;align-items:center}.keep{min-height:44px}.keep[aria-pressed=true]{font-weight:600;text-decoration:none}li .miss{color:#a03a1c}#more{display:block;margin:36px auto 0}
+.wide{overflow-x:auto;margin:14px 0 20px}#c{width:min(980px,calc(100vw - 32px))}#c table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.4}#c th,#c td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);min-width:132px}#c thead th{font-size:18px}#c .ph{border-radius:10px;margin-bottom:8px}#c tbody th{font-weight:400;color:var(--soft);min-width:104px}
+.apps{display:flex;gap:6px 20px;flex-wrap:wrap;margin-top:14px}.apps a{color:var(--blue);padding:6px 0;text-underline-offset:3px}
+footer h3{font-size:16px;margin:14px 0 2px;color:var(--ink)}footer p{max-width:75ch;margin:0 0 8px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:14px;color:var(--soft)}footer a{color:inherit}summary{cursor:pointer;padding:6px 0}
+dialog{border:0;border-radius:18px;padding:28px;width:min(560px,calc(100vw - 32px));color:inherit;box-shadow:0 20px 70px #0f2a3a55}dialog::backdrop{background:#16313f88}
+dialog h2{margin:0 0 6px}dialog p{margin:0 0 16px}label{display:block;font-weight:600;margin-bottom:6px}dialog .two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}dialog{max-height:calc(100dvh - 24px);overflow:auto}
+#budget{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:6px 14px;border:0;padding:0;margin:0;min-width:0}#budget legend{font-weight:600;padding:0;margin-bottom:6px}#budget legend span{font-weight:400;color:var(--soft)}#budget label{font-weight:400;color:var(--soft);font-size:16px;margin-bottom:4px}
+#prompt{width:100%;height:210px;border:1.5px solid #a9b8bf;border-radius:10px;padding:12px;font-size:15px;line-height:1.45;margin-bottom:14px;background:#fff;resize:vertical}.row{display:flex;gap:20px;align-items:center;flex-wrap:wrap}#said{min-height:24px;margin:10px 0 0;color:var(--soft)}
+@media(max-width:1020px){.menus{grid-template-columns:repeat(3,minmax(0,1fr))}main{grid-template-columns:1fr}aside{position:static;grid-row:2;margin-bottom:28px}#map{aspect-ratio:16/9}}
+@media(max-width:640px){.menus{grid-template-columns:1fr 1fr}#budget{grid-template-columns:1fr 1fr}#budget div:last-child{grid-column:1/-1}.wrap{padding:0 18px}header{padding:12px 0 22px}.site{margin-bottom:8px}h1{font-size:32px}#list{grid-template-columns:1fr;gap:32px}form{flex-wrap:wrap}#mood{flex-basis:100%}.go{width:100%}#map{aspect-ratio:4/3}.try button{display:block}}
+</style></head><body><div class="wrap">
+<header><a class="site" href="../../">Vikram Nallakrishnan</a><a class="site back" href="../">Back to projects</a><h1>Where would you like to go?</h1>
+<form id="f"><input id="mood" type="search" aria-label="Describe the trip you want" placeholder="Old towns by the sea in June, no crowds" maxlength="200" autocomplete="off" enterkeyhint="search"><button class="go">Find places</button></form>
+<p class="try" id="ex"></p>
+<details class="pick" id="refine" open><summary>Filters</summary>
+<div class="menus"><div><label for="when">When</label><select id="when"></select></div><div><label for="where">Where</label><select id="where"></select></div><div><label for="sky">Weather</label><select id="sky"></select></div><div><label for="price">Prices</label><select id="price"></select></div>
+<div><label for="from">Flying from</label><input class="t" id="from" list="homes" placeholder="Your city" autocomplete="off" maxlength="60"><datalist id="homes"></datalist></div><div><label for="fly">Flight time</label><select id="fly"></select></div></div>
+<p id="flynote" role="status"></p>
+<details id="things"><summary>What you want to do</summary><div id="wishes" role="group" aria-label="What you want to do"></div>
+<label class="check"><input type="checkbox" id="safe" checked>Skip countries the US advises people to reconsider visiting</label></details></details></header>
+<main><div id="top"><p id="saved" class="line" hidden></p><div id="head"><h2 id="say" aria-live="polite" tabindex="-1"></h2><label id="sorting">Sort by <select id="sort"><option value="best">Best match</option><option value="price">Lowest prices</option><option value="near">Shortest flight</option></select></label></div><p id="asked" class="line"></p><p id="tip" hidden></p><p id="unread" hidden></p></div><div><ol id="list"></ol><button id="more" type="button" class="plan" hidden></button></div><aside><svg id="map" role="group" aria-label="Map of your matches"></svg></aside></main>
+<footer><details><summary>Photo credits, sources and how it works</summary>
+<h3>Photos on this page</h3><p id="cred"></p>
+<h3>How places are chosen</h3><p>Your words are matched to things that can be counted at each place: restaurants, museums, beaches, stations, rainy days, prices. The places that do well on everything you asked for come first, and any that miss something say so. It can count restaurants, but it can’t tell you which are good, and maps are fuller in some countries than others, so well-known gaps are corrected by hand.</p>
+<h3>Your privacy</h3><p>Matching happens in your browser. What you type goes nowhere unless you open an assistant with it or share the page’s address, which includes your search.</p>
+<h3>Where the facts come from</h3><p>Places: <a href="https://overturemaps.org">Overture Maps Foundation</a>, December 2026, including <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. Climate averages: <a href="https://github.com/Wefixit-Belgium/climate-travel-dataset">waarishetwarm.be</a> with <a href="https://open-meteo.com">Open-Meteo</a> (ERA5, Copernicus), and <a href="https://worldweatherweb.com">WorldWeatherWeb</a> with NASA POWER and Meteostat, CC BY 4.0. Daytime highs and rainy days are corrected with weather station records from <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily">NOAA GHCN-Daily</a>, 1995 to 2024. Prices for the whole country: <a href="https://wdi.worldbank.org/table/4.16">World Bank</a>, 2024. World Heritage sites: <a href="https://whc.unesco.org/en/list/">UNESCO</a>, 2019. Travel advice: <a href="https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html">US State Department</a>, read on December 28, 2026. Map outlines and departure cities: Natural Earth. Flight times are worked out from distance, not from airline schedules.</p></details></footer></div>
+<dialog id="d" aria-labelledby="dt"><h2 id="dt" tabindex="-1"></h2><p>Fill in what you know, then copy this into ChatGPT, Claude or any AI assistant. It will plan the trip with you.</p>
+<div class="two"><div style="grid-column:1/-1"><label for="dest">Place</label><select id="dest"></select></div>
+<div><label for="days">Days</label><input class="t" id="days" type="number" min="1" max="60" value="5" inputmode="numeric"></div><div><label for="who">Who’s going</label><select id="who"><option>Two adults</option><option>Just me</option><option>A family with kids</option><option>A group of friends</option></select></div>
+<div style="grid-column:1/-1"><label for="from2">Leaving from</label><input class="t" id="from2" placeholder="City or airport" maxlength="60" autocomplete="off"></div><fieldset id="budget"><legend>Budget <span>for everyone, whole trip, including getting there</span></legend>
+<div><label for="low">From</label><input class="t" id="low" type="number" min="0" step="any" inputmode="numeric" placeholder="Any"></div><div><label for="high">To</label><input class="t" id="high" type="number" min="0" step="any" inputmode="numeric" placeholder="Any"></div><div><label for="money">Currency</label><select id="money"></select></div></fieldset>
+<div style="grid-column:1/-1"><label for="extra">Anything else</label><input class="t" id="extra" placeholder="Allergies, access needs, must-dos" maxlength="200" autocomplete="off"></div></div>
+<label for="prompt">Your prompt</label><textarea id="prompt" spellcheck="false"></textarea><div class="row"><button class="go" id="copy" type="button">Copy</button><button class="plain" id="shut" type="button">Close</button></div><p id="said" role="status"></p><div class="apps" id="apps"></div></dialog>
+<dialog id="c" aria-labelledby="ct"><h2 id="ct">Your saved places</h2><div class="wide"><table id="table"></table></div><div class="row"><button class="go" id="cplan" type="button">Help me choose</button><button class="plain" id="cshut" type="button">Close</button></div></dialog>
+<script src="cities.js"></script><script src="places.js"></script><script src="matcher.js"></script><script src="map.js"></script><script src="about.js"></script><script src="app.js"></script></body></html>
