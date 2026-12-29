@@ -6,6 +6,7 @@
 <title>Kitchen | Vikram Nallakrishnan</title>
 <meta name="description" content="Recipes Vikram Nallakrishnan cooks at home.">
 <link rel="canonical" href="https://vikram-nallakrishnan.com/kitchen/">
+<meta name="theme-color" content="#0B1426">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kitchen | Vikram Nallakrishnan">
@@ -16,46 +17,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <style>
-body{margin:0;background:#0B1426}
-a:focus-visible{outline:3px solid #8FB0FF;outline-offset:4px}
-.home{color:#8FB0FF;text-decoration:none}
-.home:hover{color:#F4F6F9}
+.jump{display:flex;flex-wrap:wrap;gap:0 32px;margin-top:14px;font-size:19px}
+.jump a{display:inline-flex;align-items:center;min-height:44px}
+article{margin-top:40px;scroll-margin-top:20px}
+article+article{margin-top:96px}
+article img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+h2{margin-top:32px;font-size:clamp(38px,4.4vw,58px);line-height:1.05;letter-spacing:-.02em}
+.meta{margin:10px 0 0;color:var(--soft)}
+.cook{display:grid;gap:40px;margin-top:36px}
+h3{margin-bottom:14px;font-size:27px;line-height:1.2}
+ul,ol{margin:0;padding:0;list-style:none}
+ul li{display:grid;grid-template-columns:var(--amt) minmax(0,1fr);gap:0 14px;padding:7px 0;border-top:1px solid var(--line)}
+ul{--amt:7.2em}
+ul b{font-weight:400;color:var(--blue)}
+ol{counter-reset:s;display:grid;gap:18px;font-size:19px;max-width:62ch}
+ol li{counter-increment:s;display:grid;grid-template-columns:1.5em minmax(0,1fr)}
+ol li::before{content:counter(s);color:var(--blue);font-variant-numeric:tabular-nums}
+.note{margin:32px 0 0;max-width:62ch;color:var(--soft)}
+@media (min-width:900px){.cook{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}.need{position:sticky;top:24px;align-self:start}}
+@media (max-width:640px){article{margin-top:28px}article+article{margin-top:72px}article img{width:calc(100% + 36px);max-width:none;margin:0 -18px;aspect-ratio:4/3;border-radius:0}h2{margin-top:24px}ol{font-size:18px}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
-<div style="box-sizing:border-box;background:#0B1426;color:#F4F6F9;font-family:'Public Sans',system-ui,sans-serif;font-size:17px;line-height:1.5">
-<header style="width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:32px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between">
-<a class="home" href="../" style="min-height:44px;display:flex;align-items:center;font-weight:600">Vikram Nallakrishnan</a>
-<a class="home" href="../" style="min-height:44px;display:flex;align-items:center">Back to the menu</a>
-</header>
-<main style="width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:48px 32px 112px">
-<h1 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(64px,11vw,160px);line-height:1;letter-spacing:-0.03em">kitchen</h1>
-<p style="margin:32px 0 0;max-width:38ch;font-size:22px;color:#DDE2FF;text-wrap:pretty">Not a chef. A novice with a protein target and a pot.</p>
-<div style="margin-top:72px;display:flex;flex-direction:column;gap:40px">
-<article style="background:#122042;border-radius:20px;padding:clamp(24px,4vw,48px)">
-<img src="butterless.jpg" alt="Butter-less chicken in a cream enameled pot, finished with fresh cilantro" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin:0 0 32px">
-<h2 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4vw,56px);line-height:1.05;letter-spacing:-0.02em">Butter-less chicken</h2>
-<p style="margin:12px 0 0;color:#B4BED6;font-size:16px">Serves 4. About 1 hour, roughly 25 minutes of it hands-on.</p>
-<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:40px 64px">
-<div style="flex:1 1 280px;min-width:0"><h3 style="margin:0 0 16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:26px">Ingredients</h3><ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px"><li>1 1/2 lb boneless chicken thighs, cut bite-size</li><li>1 tsp salt</li><li>1/2 tsp black pepper</li><li>2 tbsp olive oil</li><li>1 medium onion, diced</li><li>4 garlic cloves, minced</li><li>1 tbsp fresh ginger, grated</li><li>1 tsp ground cumin</li><li>1/2 tsp ground turmeric</li><li>1/4 tsp cayenne</li><li>1 1/2 tsp garam masala</li><li>1 can (15 oz) diced tomatoes</li><li>1/2 cup chicken broth</li><li>1/4 cup plain Greek yogurt</li><li>1/2 cup light coconut milk</li><li>Juice of 1/2 lemon</li><li>Fresh cilantro, chopped, to finish</li></ul></div>
-<div style="flex:2 1 380px;min-width:0"><h3 style="margin:0 0 16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:26px">Method</h3><ol style="margin:0;padding:0 0 0 24px;display:flex;flex-direction:column;gap:14px"><li style="padding-left:8px">Season the chicken with the salt and pepper.</li><li style="padding-left:8px">Heat the oil in a large pot or Dutch oven over medium-high. Sear the chicken in batches, about 4 minutes each, until browned but not cooked through. Set aside.</li><li style="padding-left:8px">Soften the onion, about 4 minutes. Add the garlic and ginger for about 1 minute.</li><li style="padding-left:8px">Stir in the cumin, turmeric, cayenne and garam masala for 30 seconds.</li><li style="padding-left:8px">Add the tomatoes and broth, scraping up the browned bits. Return the chicken.</li><li style="padding-left:8px">Bring to a simmer, then cover on low until the chicken is tender and cooked through.</li><li style="padding-left:8px">Stir in the yogurt and coconut milk. Simmer uncovered a few minutes to thicken, without boiling.</li><li style="padding-left:8px">Off the heat, add the lemon juice and top with cilantro. Serve over rice or with naan.</li></ol></div>
+<header class="wrap top"><a href="../">Vikram Nallakrishnan</a><a href="../">Back to the menu</a></header>
+<main class="wrap">
+<h1 class="title" style="view-transition-name:kitchen">kitchen</h1>
+<p class="lede">Recipes I cook at home.</p>
+<nav class="jump" aria-label="Recipes"><a href="#butterless">Butter-less chicken</a><a href="#tagine">Spicy chicken and chickpea tagine</a></nav>
+<article id="butterless">
+<img src="butterless.webp" srcset="butterless-800.webp 800w, butterless.webp 1251w" sizes="(max-width:1176px) 100vw, 1120px" width="1251" height="1117" alt="Butter-less chicken in a cream enameled pot, finished with fresh cilantro">
+<h2>Butter-less chicken</h2>
+<p class="meta">Serves 4. About 1 hour, roughly 25 minutes of it hands-on.</p>
+<div class="cook">
+<section class="need"><h3>Ingredients</h3><ul><li><b>1½ lb</b> <span>boneless chicken thighs, cut bite-size</span></li><li><b>1 tsp</b> <span>salt</span></li><li><b>½ tsp</b> <span>black pepper</span></li><li><b>2 tbsp</b> <span>olive oil</span></li><li><b>1</b> <span>medium onion, diced</span></li><li><b>4</b> <span>garlic cloves, minced</span></li><li><b>1 tbsp</b> <span>fresh ginger, grated</span></li><li><b>1 tsp</b> <span>ground cumin</span></li><li><b>½ tsp</b> <span>ground turmeric</span></li><li><b>¼ tsp</b> <span>cayenne</span></li><li><b>1½ tsp</b> <span>garam masala</span></li><li><b>1 can (15 oz)</b> <span>diced tomatoes</span></li><li><b>½ cup</b> <span>chicken broth</span></li><li><b>¼ cup</b> <span>plain Greek yogurt</span></li><li><b>½ cup</b> <span>light coconut milk</span></li><li><b></b><span>Juice of ½ lemon</span></li><li><b></b><span>Fresh cilantro, chopped, to finish</span></li></ul></section>
+<section><h3>Method</h3><ol><li>Season the chicken with the salt and pepper.</li><li>Heat the oil in a large pot or Dutch oven over medium-high. Sear the chicken in batches, about 4 minutes each, until browned but not cooked through. Set aside.</li><li>Soften the onion, about 4 minutes. Add the garlic and ginger for about 1 minute.</li><li>Stir in the cumin, turmeric, cayenne and garam masala for 30 seconds.</li><li>Add the tomatoes and broth, scraping up the browned bits. Return the chicken.</li><li>Bring to a simmer, then cover on low until the chicken is tender and cooked through.</li><li>Stir in the yogurt and coconut milk. Simmer uncovered a few minutes to thicken, without boiling.</li><li>Off the heat, add the lemon juice and top with cilantro. Serve over rice or with naan.</li></ol></section>
 </div>
-
 </article>
-<article style="background:#122042;border-radius:20px;padding:clamp(24px,4vw,48px)">
-<img src="tagine.jpg" loading="lazy" alt="Spicy chicken and chickpea tagine in a cream enameled pot, topped with fresh cilantro" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin:0 0 32px">
-<h2 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4vw,56px);line-height:1.05;letter-spacing:-0.02em">Spicy chicken and chickpea tagine</h2>
-<p style="margin:12px 0 0;color:#B4BED6;font-size:16px">Serves 4. About 1 hour to 1 hour 15 minutes, roughly 20 of it hands-on.</p>
-<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:40px 64px">
-<div style="flex:1 1 280px;min-width:0"><h3 style="margin:0 0 16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:26px">Ingredients</h3><ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px"><li>8 boneless, skinless chicken thighs</li><li>1 tsp salt</li><li>1/2 tsp black pepper</li><li>2 tbsp olive oil</li><li>1 yellow onion, diced</li><li>4 garlic cloves, minced</li><li>1 1/2 tsp ground cumin</li><li>1 tsp ground cinnamon</li><li>1 tsp ground ginger</li><li>1/2 tsp ground turmeric</li><li>1 tsp cayenne</li><li>1 tbsp harissa paste</li><li>1 cup canned diced tomatoes</li><li>1 1/2 cups chicken broth</li><li>2 cups chickpeas, drained and rinsed</li><li>1/4 cup fresh cilantro, chopped</li><li>Juice of 1 lemon</li></ul></div>
-<div style="flex:2 1 380px;min-width:0"><h3 style="margin:0 0 16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:26px">Method</h3><ol style="margin:0;padding:0 0 0 24px;display:flex;flex-direction:column;gap:14px"><li style="padding-left:8px">Season the chicken with the salt and pepper.</li><li style="padding-left:8px">Heat the oil over medium-high. Sear the chicken 3 to 4 minutes per side, then set aside.</li><li style="padding-left:8px">Soften the onion, about 3 minutes. Add the garlic for 30 seconds.</li><li style="padding-left:8px">Stir in the cumin, cinnamon, ginger, turmeric, cayenne and harissa for 30 seconds.</li><li style="padding-left:8px">Add the tomatoes and broth, scraping up the browned bits. Return the chicken.</li><li style="padding-left:8px">Cover and simmer on low for 30 minutes.</li><li style="padding-left:8px">Stir in the chickpeas and cook uncovered about 10 minutes, until the sauce thickens slightly.</li><li style="padding-left:8px">Finish with the cilantro and lemon juice.</li></ol></div>
+<article id="tagine">
+<img src="tagine.webp" srcset="tagine-800.webp 800w, tagine.webp 1400w" sizes="(max-width:1176px) 100vw, 1120px" width="1400" height="1206" alt="Spicy chicken and chickpea tagine in a cream enameled pot, topped with fresh cilantro" loading="lazy">
+<h2>Spicy chicken and chickpea tagine</h2>
+<p class="meta">Serves 4. About 1 hour to 1 hour 15 minutes, roughly 20 of it hands-on.</p>
+<div class="cook">
+<section class="need"><h3>Ingredients</h3><ul><li><b>8</b> <span>boneless, skinless chicken thighs</span></li><li><b>1 tsp</b> <span>salt</span></li><li><b>½ tsp</b> <span>black pepper</span></li><li><b>2 tbsp</b> <span>olive oil</span></li><li><b>1</b> <span>yellow onion, diced</span></li><li><b>4</b> <span>garlic cloves, minced</span></li><li><b>1½ tsp</b> <span>ground cumin</span></li><li><b>1 tsp</b> <span>ground cinnamon</span></li><li><b>1 tsp</b> <span>ground ginger</span></li><li><b>½ tsp</b> <span>ground turmeric</span></li><li><b>1 tsp</b> <span>cayenne</span></li><li><b>1 tbsp</b> <span>harissa paste</span></li><li><b>1 cup</b> <span>canned diced tomatoes</span></li><li><b>1½ cups</b> <span>chicken broth</span></li><li><b>2 cups</b> <span>chickpeas, drained and rinsed</span></li><li><b>¼ cup</b> <span>fresh cilantro, chopped</span></li><li><b></b><span>Juice of 1 lemon</span></li></ul></section>
+<section><h3>Method</h3><ol><li>Season the chicken with the salt and pepper.</li><li>Heat the oil over medium-high. Sear the chicken 3 to 4 minutes per side, then set aside.</li><li>Soften the onion, about 3 minutes. Add the garlic for 30 seconds.</li><li>Stir in the cumin, cinnamon, ginger, turmeric, cayenne and harissa for 30 seconds.</li><li>Add the tomatoes and broth, scraping up the browned bits. Return the chicken.</li><li>Cover and simmer on low for 30 minutes.</li><li>Stir in the chickpeas and cook uncovered about 10 minutes, until the sauce thickens slightly.</li><li>Finish with the cilantro and lemon juice.</li></ol><p class="note">Want more heat? Add more harissa. I use olive oil rather than cooking spray, since the enamel pot I cook it in advises against aerosols.</p></section>
 </div>
-<p style="margin:32px 0 0;color:#B4BED6;max-width:62ch;font-size:16px">Want more heat? Add more harissa. I use olive oil rather than cooking spray, since the enamel pot I cook it in advises against aerosols.</p>
 </article>
-</div>
 </main>
-</div>
 <script data-goatcounter="https://vikram-nallakrishnan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -6,6 +6,7 @@
 <title>Projects | Vikram Nallakrishnan</title>
 <meta name="description" content="Things Vikram Nallakrishnan has built.">
 <link rel="canonical" href="https://vikram-nallakrishnan.com/projects/">
+<meta name="theme-color" content="#0B1426">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Projects | Vikram Nallakrishnan">
@@ -16,29 +17,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <style>
-body{margin:0;background:#0B1426}
-a:focus-visible{outline:3px solid #8FB0FF;outline-offset:4px}
-.home{color:#8FB0FF;text-decoration:none}
-.home:hover{color:#F4F6F9}
+.item{display:grid;gap:24px;margin-top:48px;text-decoration:none;color:var(--pale)}
+.item img{width:100%;height:auto;border-radius:14px}
+.item h2{display:flex;align-items:center;gap:16px;font-size:clamp(38px,4vw,54px);line-height:1.05;letter-spacing:-.02em;color:var(--ink);transition:color .25s}
+.item:hover h2,.item:focus-visible h2{color:var(--blue)}
+.item:hover .arr,.item:focus-visible .arr{transform:translateX(8px)}
+.item p{margin:14px 0 0;max-width:40ch;font-size:19px}
+.item .credit{font-size:15px;color:var(--soft)}
+@media (min-width:900px){.item{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:48px;align-items:center;margin-top:56px}}
+@media (max-width:640px){.item{margin-top:32px}.item img{aspect-ratio:4/5;object-fit:cover;object-position:top}}
 </style>
 </head>
 <body>
-<div style="box-sizing:border-box;background:#0B1426;color:#F4F6F9;font-family:'Public Sans',system-ui,sans-serif;font-size:17px;line-height:1.5">
-<header style="width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:32px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between">
-<a class="home" href="../" style="min-height:44px;display:flex;align-items:center;font-weight:600">Vikram Nallakrishnan</a>
-<a class="home" href="../" style="min-height:44px;display:flex;align-items:center">Back to the menu</a>
-</header>
-<main style="width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:48px 32px 112px">
-<h1 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(64px,11vw,160px);line-height:1;letter-spacing:-0.03em">projects</h1>
-<article style="margin-top:72px;background:#122042;border-radius:20px;padding:clamp(24px,4vw,48px)">
-<a href="trip-matcher/" tabindex="-1" aria-hidden="true"><img src="trip-matcher.jpg" alt="" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;margin:0 0 32px"></a>
-<h2 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(36px,4.4vw,56px);line-height:1.05;letter-spacing:-0.02em"><a class="home" href="trip-matcher/" style="display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:44px"><span>Trip matcher</span><svg aria-hidden="true" width="32" height="32" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h2>
-<p style="margin:12px 0 0;max-width:52ch;font-size:20px;color:#DDE2FF;text-wrap:pretty">Describe the trip you want and get places that fit, with a prompt to plan it in your own AI assistant.</p>
-<p style="margin:12px 0 0;color:#B4BED6;font-size:16px">Photo credits are at the bottom of the trip matcher page.</p>
-</article>
+<header class="wrap top"><a href="../">Vikram Nallakrishnan</a><a href="../">Back to the menu</a></header>
+<main class="wrap">
+<h1 class="title" style="view-transition-name:projects">projects</h1>
+<p class="lede">Things I’ve built.</p>
+<a class="item" href="trip-matcher/">
+<picture><source media="(max-width:640px)" srcset="trip-matcher-phone.webp"><source srcset="trip-matcher.webp" type="image/webp"><img src="trip-matcher.jpg" alt="" width="1600" height="1000"></picture>
+<div><h2>Trip matcher<svg class="arr" aria-hidden="true" viewBox="0 0 40 40"><path d="M8 20H31M22 11L31 20L22 29"/></svg></h2>
+<p>Describe the trip you want and get places that fit, with a prompt to plan it in your own AI assistant.</p>
+<p class="credit">Photo credits are at the bottom of the trip matcher page.</p></div>
+</a>
 </main>
-</div>
 <script data-goatcounter="https://vikram-nallakrishnan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

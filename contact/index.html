@@ -6,6 +6,7 @@
 <title>Contact | Vikram Nallakrishnan</title>
 <meta name="description" content="How to reach Vikram Nallakrishnan.">
 <link rel="canonical" href="https://vikram-nallakrishnan.com/contact/">
+<meta name="theme-color" content="#0B1426">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact | Vikram Nallakrishnan">
@@ -14,34 +15,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <style>
-body{margin:0;background:#0B1426}
-a:focus-visible{outline:3px solid #8FB0FF;outline-offset:4px}
-.home{color:#8FB0FF;text-decoration:none}
-.home:hover{color:#F4F6F9}
-.out{color:#F4F6F9;text-decoration:none;transition:color 250ms ease}
-.out .arr{transition:transform 250ms ease,opacity 250ms ease}
-.out:hover{color:#8FB0FF}
-.out:hover .arr{transform:translateX(8px);opacity:1}
-@media (prefers-reduced-motion:reduce){.out,.out .arr{transition:none}.out:hover .arr{transform:none}}
+.ways{margin-top:clamp(36px,6vh,64px);display:grid;justify-items:start}
+.out{display:inline-flex;align-items:center;gap:16px;min-height:64px;color:var(--ink);text-decoration:none;font:500 clamp(28px,4.4vw,48px)/1.2 Newsreader,Georgia,serif;letter-spacing:-.015em;transition:color .25s}
+.out:hover,.out:focus-visible{color:var(--blue)}
+.out .arr{opacity:.55}
+.mail{font-size:clamp(17px,5.5vw,48px)}
+@media (max-width:640px){.mail .arr{width:22px;height:22px}}
 </style>
 </head>
 <body>
-<div style="min-height:100vh;min-height:100svh;box-sizing:border-box;background:#0B1426;color:#F4F6F9;font-family:'Public Sans',system-ui,sans-serif;font-size:18px;line-height:1.5;display:flex;flex-direction:column">
-<header style="width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:32px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between">
-<a class="home" href="../" style="min-height:44px;display:flex;align-items:center;font-weight:600">Vikram Nallakrishnan</a>
-<a class="home" href="../" style="min-height:44px;display:flex;align-items:center">Back to the menu</a>
-</header>
-<main style="flex:1;width:100%;max-width:1120px;margin:0 auto;box-sizing:border-box;padding:48px 32px 96px;display:flex;flex-direction:column;justify-content:center">
-<h1 style="margin:0;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(64px,11vw,160px);line-height:1;letter-spacing:-0.03em">contact</h1>
-<p style="margin:32px 0 0;max-width:36ch;font-size:22px;color:#DDE2FF;text-wrap:pretty">If you're getting AI to land inside a large organization, or building a team that does, write to me.</p>
-<div style="margin-top:56px;display:flex;flex-direction:column">
-<a class="out" href="mailto:vikram.nallakrishnan@gmail.com" style="min-height:64px;display:flex;align-items:center;gap:16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(16px,4.9vw,44px);line-height:1.2;letter-spacing:-0.01em"><span style="min-width:0;overflow-wrap:anywhere">vikram.nallakrishnan@gmail.com</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-<a class="out" href="https://www.linkedin.com/in/vikramnallakrishnan" target="_blank" rel="noopener" style="min-height:64px;display:flex;align-items:center;gap:16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(16px,4.9vw,44px);line-height:1.2;letter-spacing:-0.01em"><span>LinkedIn</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-<a class="out" href="https://substack.com/@vikramnallakrishnan" target="_blank" rel="noopener" style="min-height:64px;display:flex;align-items:center;gap:16px;font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(16px,4.9vw,44px);line-height:1.2;letter-spacing:-0.01em"><span>Substack</span><span class="arr" style="display:flex;opacity:0.5"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 40 40" fill="none" style="flex:none"><path d="M8 20 H31 M22 11 L31 20 L22 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+<header class="wrap top"><a href="../">Vikram Nallakrishnan</a><a href="../">Back to the menu</a></header>
+<main class="wrap">
+<h1 class="title" style="view-transition-name:contact">contact</h1>
+<p class="lede">I’d love to get in touch with you.</p>
+<div class="ways">
+<a class="out mail" href="mailto:vikram.nallakrishnan@gmail.com"><span>vikram.nallakrishnan@gmail.com</span><svg class="arr" aria-hidden="true" viewBox="0 0 40 40"><path d="M8 20H31M22 11L31 20L22 29"/></svg></a>
+<a class="out" href="https://www.linkedin.com/in/vikramnallakrishnan" target="_blank" rel="noopener"><span>LinkedIn</span><svg class="arr" aria-hidden="true" viewBox="0 0 40 40"><path d="M8 20H31M22 11L31 20L22 29"/></svg></a>
+<a class="out" href="https://substack.com/@vikramnallakrishnan" target="_blank" rel="noopener"><span>Substack</span><svg class="arr" aria-hidden="true" viewBox="0 0 40 40"><path d="M8 20H31M22 11L31 20L22 29"/></svg></a>
 </div>
 </main>
-</div>
 <script data-goatcounter="https://vikram-nallakrishnan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
