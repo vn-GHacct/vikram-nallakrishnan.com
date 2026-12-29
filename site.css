@@ -19,7 +19,7 @@ a:hover>.arr,a:focus-visible>.arr{transform:translateX(8px)}
 .top a:first-child{font-weight:600}
 main.wrap{padding-top:28px;padding-bottom:112px}
 .title{font-size:clamp(60px,7vw,96px);line-height:1;letter-spacing:-.03em;width:max-content}
-.lede{margin:20px 0 0;max-width:46ch;font-size:clamp(19px,1.6vw,22px);color:var(--pale)}
+.lede{margin:10px 0 0;max-width:46ch;font-size:clamp(19px,1.6vw,22px);color:var(--pale)}
 
 /* The word you pick on the menu travels to the top of its page */
 @media (prefers-reduced-motion:no-preference){

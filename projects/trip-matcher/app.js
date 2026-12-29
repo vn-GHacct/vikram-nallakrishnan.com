@@ -355,6 +355,9 @@ function save() { try { sessionStorage.setItem('trip-matcher-5', JSON.stringify(
 try { const s = JSON.parse(sessionStorage.getItem('trip-matcher-5')); if (s) { KEEP.forEach((id, i) => { $(id).value = s[i]; }); $('safe').checked = s[KEEP.length]; } } catch {}
 try { saved = JSON.parse(localStorage.getItem('trip-matcher-saved') || '[]').filter(byName).slice(0, 4); } catch {}
 if (innerWidth < 1021) $('refine').open = false;
+// A note about the flight fields opens the section they sit in
+const showNote = () => { if ($('flynote').textContent) $('refine').open = $('things').open = true; };
+new MutationObserver(showNote).observe($('flynote'), { childList: true, characterData: true, subtree: true }); showNote();
 const first = fromLink(); if (first) { text = first; $('mood').value = first; }
 q = read(text);
 run();
